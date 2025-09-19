@@ -1,4 +1,5 @@
 #include <iostream>
+#include <iomanip>
 using namespace std;
 
 // this will calculate pi using Leibniz's formula to solve for pi
@@ -10,7 +11,7 @@ double pi = 1.0;
 
 int main()
     {
-    for (int i=1; i<100000; i++)
+    for (int i=1; i<1000000; i++)
         {
             n += 2;
             pi -= (1.0/n);
@@ -21,6 +22,7 @@ int main()
     n +=2;
     pi -= (1.0/n);
 
-    cout << pi*4 << endl;
+    cout << "Pi calculated: "<< setprecision(10) << pi*4 << endl;
+    cout << "Actual Pi:     3.141592653" << endl;
     return 0;
 }
